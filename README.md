@@ -19,8 +19,10 @@ Plus a versioned **canonical content model** (`tiptap-converters/canonical`) and
 
 ## Install
 
+Not yet published to npm. Install from GitHub (the `prepare` script builds `dist/` on install):
+
 ```bash
-npm install tiptap-converters
+npm install github:vkuz123/tiptap-converters
 ```
 
 Format-specific dependencies are **optional peer deps** — install only what you need:
